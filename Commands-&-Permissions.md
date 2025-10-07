@@ -30,6 +30,11 @@ This page is an in depth documentation of all permissions & commands.
     <td>Clear your chat</td>
     <td><code>/clearchat</code></td>
   </tr>
+  <tr>
+    <td>me</td>
+    <td>Shows your player information</td>
+    <td><code>/me</code></td>
+  </tr>
 </table>
 
 ## Permissions
