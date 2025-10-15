@@ -31,9 +31,14 @@ This page is an in depth documentation of all permissions & commands.
     <td><code>/clearchat</code></td>
   </tr>
   <tr>
-    <td>me</td>
-    <td>Shows your player information</td>
-    <td><code>/me</code></td>
+    <td>info</td>
+    <td>Shows player and server information</td>
+    <td><code>/info {player|playerpp|server}</code></td>
+  </tr>
+  <tr>
+    <td>redeem</td>
+    <td>Redeem code for rewards</td>
+    <td><code>/redeem {redeem_code}</code></td>
   </tr>
 </table>
 
@@ -43,3 +48,5 @@ This page is an in depth documentation of all permissions & commands.
     - Root permission
 - `waffle.{command_name}`
     - Permission for commands
+- `waffle.{command_name}.{subcommand_name`
+    - Permission for subcommands
